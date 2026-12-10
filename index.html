@@ -326,11 +326,6 @@ $("envoyer").addEventListener("click", e => {
   window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg), "_blank");
 });
 
-/* --- Partage de l’invitation sur WhatsApp --- */
-$("partager").addEventListener("click", () => {
-  const texte = `Vous êtes invité(e) au mariage de M. et Mme Diallo, le ${CONFIG.dateTexte} à Grand Mbao. Voici votre invitation :`;
-  window.open("https://wa.me/?text=" + encodeURIComponent(texte + " " + CONFIG.lien), "_blank");
-});
 </script>
 </body>
 </html>
